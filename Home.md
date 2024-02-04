@@ -28,7 +28,7 @@ unzip develop.zip
 
 4) `cd mqtt-energenie-ener314rt-develop`
 
-5a) If you require a newer version of the dependent module [energenie-ener314rt](https://github.com/Achronite/energenie-ener314rt/tree/develop), this can be installed as follows, otherwise skip this step:
+5) If you require a newer version of the dependent module [energenie-ener314rt](https://github.com/Achronite/energenie-ener314rt/tree/develop), this can be installed as follows, otherwise skip this step:
 ```
 mkdir node_modules
 cd node_modules
@@ -37,17 +37,17 @@ unzip develop.zip
 mv energenie-ener314rt-develop energenie-ener314rt
 cd ..
 ```
-5b) Install the other node dependencies:
+6) Install the other node dependencies:
 ```
 npm install
 ```
 > NOTE: If this fails, remove `package-lock.json` and retry
 
-6) Copy over your `config.json` from your other installation
+8) Copy over your `config.json` from your other installation
 
-7) Stop the production version running (if not already done so): e.g `sudo systemctl stop mqtt-energenie-ener314rt`
+8) Stop the production version running (if not already done so): e.g `sudo systemctl stop mqtt-energenie-ener314rt`
 
-8) Start the application manually using `node app.js`
+9) Start the application manually using `node app.js`
 
 
 

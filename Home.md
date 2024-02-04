@@ -35,7 +35,9 @@ cd node_modules
 wget https://github.com/Achronite/energenie-ener314rt/archive/refs/heads/develop.zip
 unzip develop.zip
 mv energenie-ener314rt-develop energenie-ener314rt
-cd ..
+cd energenie-ener314rt
+npm install
+cd ../..
 ```
 6) Install the other node dependencies:
 ```

@@ -28,7 +28,7 @@ unzip develop.zip
 
 4) `cd mqtt-energenie-ener314rt-develop`
 
-5) Install develop branch of [energenie-ener314rt](https://github.com/Achronite/energenie-ener314rt/tree/develop):
+5a) If you require a newer version of the dependent module [energenie-ener314rt](https://github.com/Achronite/energenie-ener314rt/tree/develop), this can be installed as follows, otherwise skip this step:
 ```
 mkdir node_modules
 cd node_modules

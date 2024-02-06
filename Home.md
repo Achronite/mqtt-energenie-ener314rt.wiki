@@ -20,15 +20,15 @@ The `develop` branch of [mqtt-energenie-ener314rt](https://github.com/Achronite/
 
 The instructions for installing the develop version **with a newer version of [energenie-ener314rt](https://github.com/Achronite/energenie-ener314rt/tree/develop)** differ from the standard instructions as follows:
 
-3) Download the 'develop' branch of the application
+4) Download the 'develop' branch of the application
 ```
 wget https://github.com/Achronite/mqtt-energenie-ener314rt/archive/refs/heads/develop.zip
 unzip develop.zip
 ```
 
-4) `cd mqtt-energenie-ener314rt-develop`
+5) `cd mqtt-energenie-ener314rt-develop`
 
-5) If you require a newer version of the dependent module [energenie-ener314rt](https://github.com/Achronite/energenie-ener314rt/tree/develop), this can be installed as follows, otherwise skip this step:
+6) If you require a newer version of the dependent module [energenie-ener314rt](https://github.com/Achronite/energenie-ener314rt/tree/develop), this can be installed as follows, otherwise skip this step:
 ```
 mkdir node_modules
 cd node_modules
@@ -39,7 +39,7 @@ cd energenie-ener314rt
 npm install
 cd ../..
 ```
-6) Install the other node dependencies:
+7) Install the other node dependencies:
 ```
 npm install
 ```
@@ -47,9 +47,9 @@ npm install
 
 8) Copy over your `config.json` from your other installation
 
-8) Stop the production version running (if not already done so): e.g `sudo systemctl stop mqtt-energenie-ener314rt`
+9) Stop the production version running (if not already done so): e.g `sudo systemctl stop mqtt-energenie-ener314rt`
 
-9) Start the application manually using `node app.js`
+10) Start the application manually using `node app.js`
 
 
 
